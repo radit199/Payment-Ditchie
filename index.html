@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PAYMENT DITCHIE</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+    body {
+      margin: 0;
+      padding: 30px 15px;
+      font-family: 'Share Tech Mono', monospace;
+      background: #000;
+      color: #00BFFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      background-image: linear-gradient(to bottom, #000000, #001a00);
+      animation: matrixScroll 30s linear infinite;
+    }
+
+    @keyframes matrixScroll {
+      from { background-position: 0 0; }
+      to { background-position: 0 1000px; }
+    }
+
+    h1 {
+      color: #00ffcc;
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .thumbnail {
+      width: 160px;
+      height: 160px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #DC143C;
+      margin: 20px 0;
+    }
+
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+      max-width: 350px;
+      margin-bottom: 40px;
+    }
+
+    .product-card {
+      background: rgba(0, 30, 0, 0.6);
+      border: 1px solid #00BFFF;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 0 15px #004d26;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .product-card:hover {
+      background: rgba(0, 50, 0, 0.7);
+      transform: scale(1.03);
+    }
+
+    .product-title {
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #00ffcc;
+    }
+
+    .price {
+      font-size: 0.95em;
+      margin: 6px 0;
+      color: #DC143C;
+    }
+
+    .product-detail {
+      display: none;
+      margin-top: 8px;
+      font-size: 0.85em;
+      color: #DC143C;
+      white-space: pre-line;
+    }
+
+    button {
+      background-color: #DC143C;
+      color: black;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-family: inherit;
+      box-shadow: 0 0 10px #DC143C;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    hr {
+      width: 80%;
+      border: none;
+      height: 1px;
+      background-color: #004400;
+      margin: 30px 0;
+    }
+
+    .note {
+      color: #ccc;
+      font-size: 0.9em;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Payment Ditchie Ganteng</h1>
+  <img src="https://files.catbox.moe/tzjn04.jpg" class="thumbnail" />
+
+  <!-- QRIS & DUKUNGAN -->
+  <div class="section">
+    <button onclick="window.open('https://https://files.catbox.moe/n93a73.jpg', '_blank')">QRIS</button>
+    <button onclick="event.preventDefault()">DANA: 083129068746</button>
+  </div>
+  <div class="note">Atas Nama: <strong>Adit Ganteng Nih Boss </strong></div>
+
+  <hr />
+
+  <!-- Produk Section -->
+  <div class="section">
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Partner Pribadi ExoZet</div>
+      <div class="price">Rp200.000</div>
+      <div class="product-detail">
+Benefit:
+- Bisa Open PT basic
+- Dapet All Admin ch yg gw punya all di atas 1kp+
+- Bisa open resseler script
+- Bisa open owner script
+- Dapet no enc full sebelum rilis untuk di coba dlu
+- Dapet kepercayaan megang sc db
+- Dapet admin ch
+- Dapet no enc ( Full update & No Enc 100% )
+- Bisa open sell sc free up, no up, permanen update
+- Bisa open p.o
+- Share Function bug (tergantung ada atau ga yang bagus)
+- Dapet All project sc gw+no enc nya
+- AddDb sendiri menggunakan bot yang sudah di sediakan
+#No PTPT
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Partner ExoZet Basic</div>
+      <div class="price">Rp120.000</div>
+      <div class="product-detail">
+Benefit:
+- Bisa open resseler script
+- Bisa open owner script
+- Dapet admin ch
+- Dapet no enc full sebelum rilis untuk di coba dlu
+- Dapet kepercayaan megang sc db
+- Dapet no enc ( Full update & No Enc 100% )
+- Bisa open sell sc free up, no up, permanen update
+- Bisa open p.o
+- Share Function bug (tergantung ada atau ga yang bagus)
+- Dapet All project sc gw+no enc nya
+- AddDb sendiri menggunakan bot yang sudah di sediakan
+#No PTPT
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Owner ExoZet</div>
+      <div class="price">Rp70.000</div>
+      <div class="product-detail">
+Benefit:
+- Bisa open resseler script
+- Dapet admin ch
+- Bisa open sell sc free up, no up, permanen update
+- Bisa open p.o
+- Dapet All project sc gw
+- AddDb sendiri menggunakan bot yang sudah di sediakan
+#No PTPT
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Resseler ExoZet</div>
+      <div class="price">Rp60.000</div>
+      <div class="product-detail">
+Benefit:
+- Bisa open sell sc free up, no up, permanen update
+- Bisa open p.o
+- Dapet All project sc gw
+- AddDb sendiri menggunakan bot yang sudah di sediakan
+#No PTPT
+      </div>
+    </div>
+    
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Sc ExoZet permanen update</div>
+      <div class="price">Rp50.000</div>
+      <div class="product-detail">
+Benefit:
+- Bisa open murbug, resseler murbug, dll
+- Bisa bug org yg ga lu suka
+- Bisa open JASBUG
+- Dapet all versi tele/wa
+- bebas add db ( di add in sama seller tempat lu beli )
+#NO PT PT
+      </div>
+    </div>
+    
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Sc ExoZet Free Up 3x</div>
+      <div class="price">Rp25.000</div>
+      <div class="product-detail">
+Benefit:
+- Bisa open murbug, resseler murbug, dll
+- Bisa bug org yg ga lu suka
+- Bisa open JASBUG
+- Dapet update 3x ( tidak termasuk sama versi yg di beli )
+- bebas add db ( di add in sama seller tempat lu beli )
+#NO PT PT
+      </div>
+    </div>
+    
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Sc ExoZet No up</div>
+      <div class="price">Rp20.000</div>
+      <div class="product-detail">
+Benefit:
+- Bisa open murbug
+- Bisa bug org yg ga lu suka
+- Bisa open JASBUG
+#NO PT PT
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleDetail(card) {
+      const detail = card.querySelector('.product-detail');
+      detail.style.display = detail.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+
+</body>
+</html>
